@@ -31,22 +31,22 @@
               {
                 "showWhen": "item.status === 'DRAFT'",
                 "text": "Draft",
-                "colour": "standard"
+                "color": "standard"
               },
               {
                 "showWhen": "item.status === 'PENDING'",
                 "text": "Pending",
-                "colour": "warning"
+                "color": "warning"
               },
               {
                 "showWhen": "item.status === 'SENT'",
                 "text": "Sent",
-                "colour": "good"
+                "color": "good"
               },
               {
                 "showWhen": "item.status === 'SEND_ON_EVENT'",
                 "text": "Sending on event",
-                "colour": "good"
+                "color": "good"
               }
             ],
             "label": "{{ item.name || 'This template has no name' }}",

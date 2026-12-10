@@ -1,3 +1,24 @@
+## [1.60.1](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.60.0...v1.60.1) (2026-12-10)
+
+### Bug Fix(es) :bug:
+
+* use color on list badges [sc-34967] ([#777](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/777)) ([68abe39](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/68abe390f674ef5fd693a7ed1dc8f145b721c9bd))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#771](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/771)) ([eb86d1b](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/eb86d1bce576f66bd687ddaaa739e84e6efeff83))
+* **deps-dev:** update dependency @wmfs/tymly to v1.329.0 ([#772](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/772)) ([edb9c03](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/edb9c033a094fa01c5b551db306cf733fcc43f9a))
+* **deps-dev:** update dependency @wmfs/tymly to v1.333.0 ([#773](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/773)) ([872ec77](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/872ec7736d55a60892f7b7a1aedef19095762f97))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#776](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/776)) ([1aa8aab](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/1aa8aabcaa980ded7eeed4ca52f2dc3f5bd6ad5c))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.58.0 ([#770](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/770)) ([8e83e1f](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/8e83e1f04361a12139cbb68f888e8efabc65e03d))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#778](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/778)) ([131ae66](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/131ae66bf5e5d0afde51fb561a5e5e247f13b0cb))
+* **deps-dev:** update dependency semantic-release to v26 ([#779](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/779)) ([0106e41](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/0106e414a6b81f62c844bf9d51ef656e3fe4a5ca))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([e84d217](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/e84d217d4dd497e00a022b021596f94868e17ba4))
+* use wmfs/tymly-ci@1 [sc-34622] ([#775](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/775)) ([b622900](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/b62290039f95b225878fc65b049f90311fbb0203))
+
 ## [1.60.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.59.0...v1.60.0) (2026-11-06)
 
 ### Build system dependencies :hammer:

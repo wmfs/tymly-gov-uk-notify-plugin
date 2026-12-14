@@ -1,23 +1,11 @@
 {
   "templateMeta": {
     "name": "gov-uk-get-ready-to-send-custom-template",
-    "title": "Get Ready to Send Custom Template",
+    "title": "Get ready to send your message",
     "category": "govUkNotify"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Container",
-      "color": "accent",
-      "items": [
-        {
-          "type": "TextBlock",
-          "size": "medium",
-          "weight": "bolder",
-          "text": "Get ready to send your message"
-        }
-      ]
-    },
     {
       "type": "Container",
       "items": [

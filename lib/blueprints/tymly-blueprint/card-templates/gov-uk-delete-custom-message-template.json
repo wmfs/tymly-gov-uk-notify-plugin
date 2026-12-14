@@ -1,23 +1,11 @@
 {
   "templateMeta": {
     "name": "gov-uk-create-custom-template",
-    "title": "Create Custom Message Template",
+    "title": "Custom Message Template",
     "category": "govUkNotify"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Container",
-      "color": "accent",
-      "items": [
-        {
-          "type": "TextBlock",
-          "size": "medium",
-          "weight": "bolder",
-          "text": "Custom Message Template"
-        }
-      ]
-    },
     {
       "type": "Container",
       "items": [

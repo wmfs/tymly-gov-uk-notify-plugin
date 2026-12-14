@@ -1,15 +1,11 @@
 {
   "templateMeta": {
     "name": "gov-uk-notifications",
-    "title": "GOV UK Notifications",
+    "title": "GOV UK Notification",
     "category": "system"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Jumbotron",
-      "title": "GOV UK Notification"
-    },
     {
       "type": "Container",
       "showWhen": "data.messageStatus",

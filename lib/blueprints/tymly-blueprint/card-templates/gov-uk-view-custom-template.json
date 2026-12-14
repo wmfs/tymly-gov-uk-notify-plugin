@@ -1,23 +1,11 @@
 {
   "templateMeta": {
     "name": "gov-uk-view-custom-template",
-    "title": "${name}",
+    "title": "{{ data.name || 'This template has no name' }} - {{ { mail: 'Email template', sms: 'Text message template' }[data.messageType] }}",
     "category": "govUkNotify"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Container",
-      "color": "accent",
-      "items": [
-        {
-          "type": "TextBlock",
-          "size": "medium",
-          "weight": "bolder",
-          "text": "{{ data.name || 'This template has no name' }} - {{ { mail: 'Email template', sms: 'Text message template' }[data.messageType] }}"
-        }
-      ]
-    },
     {
       "type": "Container",
       "items": [

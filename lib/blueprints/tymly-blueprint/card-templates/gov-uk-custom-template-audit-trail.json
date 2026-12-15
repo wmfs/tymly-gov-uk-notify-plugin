@@ -1,23 +1,11 @@
 {
   "templateMeta": {
     "name": "gov-uk-view-custom-template",
-    "title": "Change history",
+    "title": "{{ data.name || 'This template has no name' }} - change history",
     "category": "govUkNotify"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Container",
-      "color": "accent",
-      "items": [
-        {
-          "type": "TextBlock",
-          "size": "medium",
-          "weight": "bolder",
-          "text": "{{ data.name || 'This template has no name' }} - change history"
-        }
-      ]
-    },
     {
       "type": "Container",
       "items": [

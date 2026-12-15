@@ -8,18 +8,6 @@
   "body": [
     {
       "type": "Container",
-      "color": "accent",
-      "items": [
-        {
-          "type": "TextBlock",
-          "size": "medium",
-          "weight": "bolder",
-          "text": "Custom Message Template Recipient"
-        }
-      ]
-    },
-    {
-      "type": "Container",
       "items": [
         {
           "type": "TextBlock",

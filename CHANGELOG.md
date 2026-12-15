@@ -1,3 +1,13 @@
+## [1.61.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.60.1...v1.61.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#781](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/781)) ([3870db2](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/3870db27e76e1dc88ef6adb1eb9224f1037a4dc5))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update devdependencies (non-major) ([#780](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/780)) ([c72b0dc](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/c72b0dc2123b836bb6d0d1ca55d05822a2a1840d))
+
 ## [1.60.1](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.60.0...v1.60.1) (2026-12-10)
 
 ### Bug Fix(es) :bug:

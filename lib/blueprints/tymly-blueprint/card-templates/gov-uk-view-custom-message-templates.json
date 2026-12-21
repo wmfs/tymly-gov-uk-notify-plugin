@@ -15,7 +15,7 @@
           "arrayPath": "data.templates",
           "clickToLaunch": true,
           "templates": {
-            "badge": [
+            "tags": [
               {
                 "showWhen": "item.status === 'DRAFT'",
                 "text": "Draft",

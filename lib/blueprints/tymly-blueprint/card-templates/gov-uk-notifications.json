@@ -51,7 +51,7 @@
               "horizontalAlignment": "right",
               "actions": [
                 {
-                  "type": "Action.ApiLookup",
+                  "type": "Action.Execute",
                   "id": "notifyLookup",
                   "title": "Search",
                   "stateMachineName": "tymly_getGovUkNotifications_1_0",

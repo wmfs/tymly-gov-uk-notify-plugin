@@ -35,7 +35,7 @@
     "@semantic-release/exec": "7.1.0",
     "@semantic-release/git": "11.0.1",
     "@wmfs/tymly": "1.337.0",
-    "@wmfs/tymly-cardscript-plugin": "1.59.0",
+    "@wmfs/tymly-cardscript-plugin": "1.60.0",
     "@wmfs/tymly-schedule-plugin": "1.17.0",
     "@wmfs/tymly-test-helpers": "1.24.3",
     "chai": "4.5.0",

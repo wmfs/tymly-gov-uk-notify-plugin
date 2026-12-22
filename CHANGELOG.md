@@ -1,3 +1,14 @@
+## [1.62.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.61.0...v1.62.0) (2026-12-21)
+
+### New Feature(s) :rocket:
+
+* [sc-35436] badge renamed tags ([#785](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/785)) ([fc99148](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/fc991487aca00a4c3701df1331b8c3cf6dcaf379))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#782](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/782)) ([0e3fd5d](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/0e3fd5d09890e2f25da0a64e4a264f072c664b81))
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#783](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/783)) ([5a270ef](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/5a270ef4732ebf0fbec47c86f237f975cc142a1e))
+
 ## [1.61.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.60.1...v1.61.0) (2026-12-15)
 
 ### New Feature(s) :rocket:

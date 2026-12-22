@@ -1,3 +1,9 @@
+## [1.63.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.62.0...v1.63.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: move cards to independent inputs and Action.ApiLookup ([#787](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/787)) ([8c8a15e](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/8c8a15e8d9a027520d186f0449fd31ee0f106f36))
+
 ## [1.62.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.61.0...v1.62.0) (2026-12-21)
 
 ### New Feature(s) :rocket:

@@ -1,3 +1,14 @@
+## [1.64.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.63.0...v1.64.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34883] Input.Text style (tel, email), autocomplete and character count; merge Input.Email, TelephoneNumber and Name ([#784](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/784)) ([339e896](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/339e896fad6dbb447cd42b6c1b08a9b8b3f17317))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.60.0 ([#786](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/786)) ([f3726aa](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/f3726aa70aeb4aa5b9e636a0f8785fcbd557a99d))
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#788](https://github.com/wmfs/tymly-gov-uk-notify-plugin/issues/788)) ([6157956](https://github.com/wmfs/tymly-gov-uk-notify-plugin/commit/6157956960a456bdc4df77c5731c04956674e52d))
+
 ## [1.63.0](https://github.com/wmfs/tymly-gov-uk-notify-plugin/compare/v1.62.0...v1.63.0) (2026-12-22)
 
 ### New Feature(s) :rocket:

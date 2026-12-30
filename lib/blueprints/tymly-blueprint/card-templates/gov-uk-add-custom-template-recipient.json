@@ -13,7 +13,8 @@
           "showWhen": "data.messageType === 'mail'",
           "id": "emailAddress",
           "title": "Email Address",
-          "type": "Input.Email",
+          "type": "Input.Text",
+          "style": "email",
           "validation": {
             "requiredIf": "data.messageType === 'mail'"
           }
@@ -22,7 +23,8 @@
           "showWhen": "data.messageType === 'sms'",
           "id": "phoneNumber",
           "title": "Phone Number",
-          "type": "Input.TelephoneNumber",
+          "type": "Input.Text",
+          "style": "tel",
           "validation": {
             "requiredIf": "data.messageType === 'sms'"
           }
